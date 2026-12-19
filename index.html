@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Life Fit · Centro kinésico de estética en Coronel</title>
+  <meta name="description" content="Life Fit · Salud y Belleza. Centro kinésico de estética en Coronel: limpiezas faciales, masajes, presoterapia y pack rejuvenecedor. Reserve su hora en línea.">
+  <meta name="theme-color" content="#fdf8f8">
+  <link rel="icon" href="./marca.svg" type="image/svg+xml">
+  <!-- primera pintura: el fondo ya en el color correcto y el hero en su lugar, con la niebla de la foto. La hoja del
+       sitio viene en <link> (retiene la pintura hasta llegar), nunca por el JS. Lo que entra por hito solo se esconde
+       con el JS funcionando (clase .js); si no carga en 4 s, el bloqueo cae y la página aparece entera.
+       -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduzido');
+      if (matchMedia('(hover: none)').matches) d.classList.add('toque');
+      setTimeout(function () { if (!window.__lifeViva) d.classList.remove('js'); }, 4000);
+    })();
+  </script>
+  <style>html{color:#2b1520;background:#fdf8f8}body{margin:0}html:not(.assentou) *,html:not(.assentou) :before,html:not(.assentou) :after{transition:none!important}</style>
+  <!-- las dos fuentes de la primera pantalla llegan junto con la hoja, para que la marca no parpadee en otra letra -->
+  <link rel="preload" href="./assets/mr-dafoe-latin-400-normal-CbwCR40x.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/index-ByPo-l-f.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B5XFKeJn.css">
+</head>
+<body>
+  <a class="pular" href="#manifesto">Saltar al contenido</a>
+
+  <header class="topo" data-topo>
+  <div class="topo__barra">
+    <a class="topo__marca" href="#inicio" aria-label="Life Fit, Salud y Belleza, inicio"><span class="topo__marca-linha"><span class="marca-letra topo__marca-nome">Life Fit</span><svg class="marca-rosa" viewBox="0 0 40 56" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 15c-2.4-1.6-2.2-4.6.4-5.2 2.6-.6 4.4 1.8 3.2 4.2-1.4 2.8-6 3-7.8.2-2-3 .4-7.4 4.6-7.8 4.6-.4 8 3.2 7.2 7.6-.8 4.8-6.2 7.4-10.6 5.6-4.6-1.8-6-7.4-3-11.4"/><path d="M11.6 9.6C9.4 13 9.6 18 12.6 21c3.2 3.2 9 3.6 13 .8 3.4-2.4 4.8-7 3.4-10.8"/><path d="M19.6 24.6c-.6 8-1.8 16-5 25.4"/><path d="M17.8 36c-4.4-3.6-9.6-3.8-12.4-1 3.8 2.6 8.4 3 12.4 1Z"/><path d="M18.6 31.6c3.6-3.4 8.4-4 11.6-1.8-3.2 2.8-7.8 3.4-11.6 1.8Z"/></g></svg></span><span class="topo__marca-sub">Salud y Belleza</span></a>
+    <nav class="topo__menu so-desk" aria-label="Secciones">
+      <a class="topo__link" href="#tratamentos"><span>Tratamientos</span></a>
+      <a class="topo__link" href="#sala"><span>La sala</span></a>
+      <a class="topo__link" href="#trabajos"><span>Sus trabajos</span></a>
+      <a class="topo__link" href="#duvidas"><span>Dudas</span></a>
+    </nav>
+    <a class="botao botao--p topo__cta" href="#agendar" data-agendar>
+      <span>Reservar</span>
+      <span class="botao__seta" aria-hidden="true">
+        <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </a>
+    <button class="topo__abre so-cel" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir el menú">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu so-cel" id="menu" hidden>
+  <nav class="menu__lista" aria-label="Secciones">
+    <a class="menu__link" href="#tratamentos">Tratamientos</a>
+    <a class="menu__link" href="#sala">La sala</a>
+    <a class="menu__link" href="#trabajos">Sus trabajos</a>
+    <a class="menu__link" href="#duvidas">Dudas</a>
+    <a class="menu__link marca-letra" href="#agendar" data-agendar>reservar</a>
+  </nav>
+</div>
+
+
+  <main>
+    <section class="hero" id="inicio" data-cena>
+  <div class="hero__painel">
+    <!-- el nombre queda DETRÁS de la modelo: la foto es un recorte con alfa (fonte/imagens.mjs), así que su cabello
+         pasa por encima de las letras, pelo a pelo -->
+    <div class="hero__nome marca-letra" aria-hidden="true">
+      <span class="hero__metade hero__metade--a"><span class="hero__letras">Life</span></span>
+      <span class="hero__metade hero__metade--b"><span class="hero__letras">Fit</span></span>
+    </div>
+    <img class="hero__foto" src="./img/hero.webp" srcset="img/hero-960.webp 960w, img/hero.webp 1536w" sizes="(max-width: 899px) 170vw, 76vw" width="1536" height="1024" alt="Imagen ilustrativa: mujer de cabello recogido y camiseta blanca de tirantes, con los ojos cerrados y el rostro en calma" fetchpriority="high" decoding="async">
+    <div class="hero__nevoa" aria-hidden="true"></div>
+
+    <h1 class="hero__h1" data-hero="h1">Centro kinésico de estética en&nbsp;Coronel.</h1>
+
+    <div class="hero__pe">
+      <p class="hero__p" data-hero="sobe">Limpiezas faciales, masajes, presoterapia y el pack rejuvenecedor. Elija el tratamiento, el día y la hora, y deje su cita reservada con un abono.</p>
+      <div class="hero__acoes" data-hero="sobe">
+        <a class="botao" href="#agendar" data-agendar>
+          <span>Reservar hora</span>
+          <span class="botao__seta" aria-hidden="true">
+            <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+        <a class="fio-link hero__link" href="#tratamentos">Ver tratamientos</a>
+      </div>
+      <p class="hero__prova pequeno" data-hero="sobe"><span>Sotomayor 505, Coronel.</span></p>
+    </div>
+
+    <a class="hero__card" href="#agendar" data-agendar="pack-ipl" data-hero="card" aria-label="Pack rejuvenecedor IPL + Dermapen, 8 sesiones, $129.000. Reservar hora">
+      <span class="hero__card-foto"><img src="./img/area-laser-440.webp" alt="" width="440" height="587" loading="eager" decoding="async"></span>
+      <span class="hero__card-txt">
+        <span class="hero__card-tags"><span class="etiqueta">Pack</span><span class="etiqueta">Rostro</span></span>
+        <span class="hero__card-nome">Pack rejuvenecedor IPL + Dermapen</span>
+        <span class="hero__card-meta">8 sesiones · $129.000</span>
+      </span>
+      <span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+    </a>
+  </div>
+</section>
+
+
+    <section class="secao manifesto" id="manifesto">
+  <div class="manifesto__fundo marca-letra" aria-hidden="true" data-desliza="-1"><span>salud y belleza</span></div>
+  <div class="miolo">
+    <p class="manifesto__frase" data-palavras>
+      Un rato para usted. Escuchamos
+      <span class="chip" data-chip><img src="./img/area-rosto-440.webp" alt="" width="440" height="587" loading="lazy" decoding="async"></span>
+      lo que busca, elegimos el tratamiento
+      <span class="chip" data-chip><img src="./img/maos-520.webp" alt="" width="520" height="650" loading="lazy" decoding="async"></span>
+      juntas y la cuidamos con calma,
+      <span class="chip" data-chip><img src="./img/macro-rosto-720.webp" alt="" width="720" height="480" loading="lazy" decoding="async"></span>
+      <span class="marca-letra manifesto__marca">en salud y belleza.</span>
+    </p>
+    <ul class="manifesto__pe">
+      <li data-entra><strong>Centro kinésico</strong><span>Atención en Sotomayor 505, Coronel.</span></li>
+      <li data-entra><strong>Reserva en línea</strong><span>Tratamiento, día y hora en un minuto, con abono.</span></li>
+      <li data-entra><strong>Gift cards</strong><span>Para regalar bienestar, desde $20.000.</span></li>
+    </ul>
+  </div>
+</section>
+
+
+    <section class="secao bento" id="cuidado">
+  <div class="miolo">
+    <header class="cab">
+      <h2 class="titulo" data-palavras>Cuidado que <span class="marca-letra">se siente.</span></h2>
+      <p class="corpo" data-entra>Precios publicados por Life Fit. Elija uno y reserve su hora.</p>
+    </header>
+
+    <div class="bento__grade">
+      <!-- la tarjeta del protocolo: la foto de borde a borde y el texto viviendo en la niebla del pie -->
+      <article class="foto foto--pe bento__a">
+        <img src="./img/maos.webp" srcset="img/maos-520.webp 520w, img/maos.webp 900w" sizes="(max-width: 899px) 92vw, 400px" alt="Imagen ilustrativa: esteticista con guantes aplica una mascarilla en el rostro de una clienta" width="900" height="1125" loading="lazy" decoding="async">
+        <span class="nevoa" aria-hidden="true"><img src="./img/maos-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+        <div class="foto__sobre cartao">
+          <span class="etiqueta">Facial</span>
+          <div class="cartao__pe" data-vidro="18 170">
+            <h3 class="cartao__nome">Limpieza facial profunda</h3>
+            <p class="cartao__desc">La base de todos los faciales de la casa.</p>
+            <div class="cartao__linha">
+              <ul class="cartao__dados">
+                <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8.6 8.4 2.7h4.9v4.9L7.4 13.5 2.5 8.6Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="10.6" cy="5.4" r="0.9" fill="currentColor"/></svg>$20.000</li>
+              </ul>
+              <a class="botao botao--p cartao__botao" href="#agendar" data-agendar="limpieza-profunda">
+                <span>Reservar</span>
+                <span class="botao__seta" aria-hidden="true">
+                  <svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                  <svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="foto foto--pe foto--legenda bento__b" style="--foco: 30% 40%">
+        <img src="./img/macro-rosto.webp" srcset="img/macro-rosto-720.webp 720w, img/macro-rosto.webp 1280w" sizes="(max-width: 899px) 92vw, 500px" alt="Imagen ilustrativa: primer plano de piel con brillo natural en el pómulo" width="1280" height="853" loading="lazy" decoding="async">
+        <span class="nevoa" aria-hidden="true"><img src="./img/macro-rosto-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+        <div class="foto__sobre palavra">
+          <p class="palavra__nome marca-letra">brillo</p>
+          <p class="palavra__txt" data-vidro="12 100">Limpieza facial + vitaminas Pink Glow. $33.000.</p>
+        </div>
+      </article>
+
+      <article class="bento__c nota" data-entra>
+        <p class="nota__num marca-letra">Gift card</p>
+        <p class="nota__frase">Regale bienestar. Desde $20.000.</p>
+        <a class="botao botao--claro botao--p nota__botao" href="#agendar" data-zap="Hola, quiero una gift card de Life Fit"><span>Pedir gift card</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </article>
+
+      <article class="foto foto--pe foto--legenda bento__d" style="--foco: 50% 50%">
+        <img src="./img/clinica-espera.webp" srcset="img/clinica-espera-520.webp 520w, img/clinica-espera.webp 900w" sizes="(max-width: 899px) 46vw, 400px" alt="Imagen ilustrativa: piedras calientes sobre una toalla rosada" width="900" height="1125" loading="lazy" decoding="async">
+        <span class="nevoa" aria-hidden="true"><img src="./img/clinica-espera-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+        <div class="foto__sobre palavra palavra--p">
+          <p class="palavra__nome marca-letra">calma</p>
+          <p class="palavra__txt" data-vidro="12 100">Masaje con piedras calientes. $26.000.</p>
+        </div>
+      </article>
+
+      <article class="foto foto--pe foto--legenda bento__e" style="--foco: 50% 60%">
+        <img src="./img/area-corpo.webp" srcset="img/area-corpo-440.webp 440w, img/area-corpo.webp 800w" sizes="(max-width: 899px) 46vw, 500px" alt="Imagen ilustrativa: sesión de presoterapia con botas de compresión" width="800" height="1067" loading="lazy" decoding="async">
+        <span class="nevoa" aria-hidden="true"><img src="./img/area-corpo-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+        <div class="foto__sobre palavra">
+          <p class="palavra__nome marca-letra">ligera</p>
+          <p class="palavra__txt" data-vidro="12 100">Presoterapia cuerpo completo. $20.000.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+    <section class="secao tratamentos" id="tratamentos">
+  <div class="miolo">
+    <header class="cab">
+      <h2 class="titulo" data-palavras>¿Por dónde quiere <span class="marca-letra">empezar?</span></h2>
+      <p class="corpo" data-entra>Tres áreas, catorce tratamientos. Elija el área y toque un tratamiento para reservar su hora. Imágenes ilustrativas.</p>
+    </header>
+
+    <div class="trat">
+      <div class="trat__cards" role="tablist" aria-label="Áreas de tratamiento">
+        <button class="trat__card foto is-ativo" type="button" role="tab" id="aba-rosto" aria-selected="true" aria-controls="painel-rosto" tabindex="0" style="--foco: 42% 30%">
+          <img src="./img/area-rosto.webp" srcset="img/area-rosto-440.webp 440w, img/area-rosto.webp 800w" sizes="(max-width: 899px) 60vw, 330px" alt="Imagen ilustrativa: mujer pelirroja con los ojos cerrados y el rostro levantado" width="800" height="1067" loading="lazy" decoding="async">
+          <span class="nevoa" aria-hidden="true"><img src="./img/area-rosto-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+          <span class="foto__sobre trat__rotulo">
+            <span class="trat__area marca-letra" data-vidro="14 150">rostro</span>
+            <span class="trat__conta">6 tratamientos</span>
+          </span>
+        </button>
+        <button class="trat__card foto" type="button" role="tab" id="aba-corpo" aria-selected="false" aria-controls="painel-corpo" tabindex="-1" style="--foco: 50% 60%">
+          <img src="./img/area-corpo.webp" srcset="img/area-corpo-440.webp 440w, img/area-corpo.webp 800w" sizes="(max-width: 899px) 60vw, 330px" alt="Imagen ilustrativa: sesión de presoterapia, piernas con botas de compresión" width="800" height="1067" loading="lazy" decoding="async">
+          <span class="nevoa" aria-hidden="true"><img src="./img/area-corpo-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+          <span class="foto__sobre trat__rotulo">
+            <span class="trat__area marca-letra" data-vidro="14 150">corporal</span>
+            <span class="trat__conta">6 tratamientos</span>
+          </span>
+        </button>
+        <button class="trat__card foto" type="button" role="tab" id="aba-laser" aria-selected="false" aria-controls="painel-laser" tabindex="-1" style="--foco: 50% 40%">
+          <img src="./img/area-laser.webp" srcset="img/area-laser-440.webp 440w, img/area-laser.webp 800w" sizes="(max-width: 899px) 60vw, 330px" alt="Imagen ilustrativa: aplicación de un equipo de luz pulsada sobre la pierna" width="800" height="1067" loading="lazy" decoding="async">
+          <span class="nevoa" aria-hidden="true"><img src="./img/area-laser-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+          <span class="foto__sobre trat__rotulo">
+            <span class="trat__area marca-letra" data-vidro="14 150">láser</span>
+            <span class="trat__conta">2 tratamientos</span>
+          </span>
+        </button>
+      </div>
+      <div class="trat__lista" data-entra>
+        <div class="trat__paineis">
+        <div class="trat__painel is-ativo" role="tabpanel" id="painel-rosto" aria-labelledby="aba-rosto">
+          <ul class="trat__itens">
+          <li><a class="trat__linha" href="#agendar" data-agendar="limpieza-profunda">
+            <span class="trat__nome">Limpieza facial profunda</span>
+            <span class="trat__meta">facial</span>
+            <span class="trat__preco">$20.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agendar="pink-glow">
+            <span class="trat__nome">Limpieza facial + vitaminas Pink Glow</span>
+            <span class="trat__meta">facial</span>
+            <span class="trat__preco">$33.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agendar="adn-salmon">
+            <span class="trat__nome">Limpieza facial + ADN de salmón</span>
+            <span class="trat__meta">facial</span>
+            <span class="trat__preco">$55.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agendar="facial-masaje">
+            <span class="trat__nome">Limpieza facial + masaje relajante</span>
+            <span class="trat__meta">facial</span>
+            <span class="trat__preco">$40.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agendar="facial-presoterapia">
+            <span class="trat__nome">Limpieza facial + presoterapia</span>
+            <span class="trat__meta">facial</span>
+            <span class="trat__preco">$40.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agendar="blefaroplasma">
+            <span class="trat__nome">Blefaroplasma</span>
+            <span class="trat__meta">facial</span>
+            <span class="trat__preco">[completar]</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          </ul>
+        </div>
+        <div class="trat__painel" role="tabpanel" id="painel-corpo" aria-labelledby="aba-corpo" inert>
+          <ul class="trat__itens">
+          <li><a class="trat__linha" href="#agendar" data-agendar="masaje-espalda">
+            <span class="trat__nome">Masaje relajante (solo espalda)</span>
+            <span class="trat__meta">corporal</span>
+            <span class="trat__preco">$20.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agendar="masaje-cuerpo">
+            <span class="trat__nome">Masaje relajante (cuerpo completo)</span>
+            <span class="trat__meta">corporal</span>
+            <span class="trat__preco">$25.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agendar="piedras">
+            <span class="trat__nome">Masaje con piedras calientes</span>
+            <span class="trat__meta">corporal</span>
+            <span class="trat__preco">$26.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agendar="presoterapia">
+            <span class="trat__nome">Presoterapia cuerpo completo</span>
+            <span class="trat__meta">corporal</span>
+            <span class="trat__preco">$20.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agendar="reductor">
+            <span class="trat__nome">Masaje reductor</span>
+            <span class="trat__meta">7 sesiones</span>
+            <span class="trat__preco">[completar]</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agendar="drenaje">
+            <span class="trat__nome">Drenaje linfático</span>
+            <span class="trat__meta">corporal</span>
+            <span class="trat__preco">[completar]</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          </ul>
+        </div>
+        <div class="trat__painel" role="tabpanel" id="painel-laser" aria-labelledby="aba-laser" inert>
+          <ul class="trat__itens">
+          <li><a class="trat__linha" href="#agendar" data-agendar="pack-ipl">
+            <span class="trat__nome">Pack rejuvenecedor IPL + Dermapen</span>
+            <span class="trat__meta">8 sesiones</span>
+            <span class="trat__preco">$129.000</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-agendar="depilacion">
+            <span class="trat__nome">Depilación láser</span>
+            <span class="trat__meta">6 sesiones</span>
+            <span class="trat__preco">[completar]</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          </ul>
+        </div>
+        </div>
+        <div class="trat__rodape">
+          <p class="pequeno">Valores publicados por Life Fit. [completar] = valor por confirmar.</p>
+          <a class="botao botao--p" href="#agendar" data-agendar><span>Reservar hora</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="madura" id="pack" data-cena>
+  <div class="madura__painel foto" style="--foco: 78% 30%">
+    <img src="./img/madura.webp" srcset="img/madura-900.webp 900w, img/madura.webp 1536w" sizes="100vw" alt="Imagen ilustrativa: mujer de cabello corto y canoso, con los ojos cerrados y el rostro al sol" width="1536" height="1024" loading="lazy" decoding="async">
+    <span class="nevoa" aria-hidden="true"><img src="./img/madura-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+    <div class="foto__sobre madura__sobre">
+      <p class="madura__num marca-letra" aria-hidden="true" data-entra>8</p>
+      <div class="madura__txt">
+        <h2 class="madura__titulo" data-palavras>Pack rejuvenecedor: IPL + Dermapen.</h2>
+        <p class="madura__p" data-entra>Luz pulsada y microagujas en ocho sesiones, pensado para manchas y líneas de expresión. $129.000.</p>
+        <p class="madura__nota pequeno" data-entra>Valor de su promoción publicada; confirmar vigencia.</p>
+        <a class="botao botao--claro" href="#agendar" data-agendar="pack-ipl" data-entra><span>Reservar el pack</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="secao clinica" id="sala">
+  <div class="miolo">
+    <header class="cab">
+      <h2 class="titulo" data-palavras>Así es <span class="marca-letra">por dentro.</span></h2>
+      <p class="corpo" data-entra>Imágenes ilustrativas: la sala, el equipo IPL, el Dermapen y las piedras calientes.</p>
+    </header>
+  </div>
+  <div class="clinica__janela" data-trilho>
+    <div class="clinica__trilho">
+        <figure class="clinica__item clinica__item--l">
+          <div class="foto"><img src="./img/clinica-recepcao.webp" srcset="img/clinica-recepcao-720.webp 720w, img/clinica-recepcao.webp 1280w" sizes="(max-width: 899px) 78vw, 620px" alt="Imagen ilustrativa: sala de tratamiento con camilla rosada y taburete" width="1280" height="853" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="./img/clinica-recepcao-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>La sala</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--p">
+          <div class="foto"><img src="./img/clinica-sala.webp" srcset="img/clinica-sala-520.webp 520w, img/clinica-sala.webp 900w" sizes="(max-width: 899px) 78vw, 360px" alt="Imagen ilustrativa: equipo de luz pulsada junto a una camilla" width="900" height="1125" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="./img/clinica-sala-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Equipo IPL</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--l">
+          <div class="foto"><img src="./img/clinica-cuidado.webp" srcset="img/clinica-cuidado-720.webp 720w, img/clinica-cuidado.webp 1280w" sizes="(max-width: 899px) 78vw, 620px" alt="Imagen ilustrativa: esteticista trabaja el rostro de una clienta bajo una lupa" width="1280" height="853" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="./img/clinica-cuidado-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Limpieza facial</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--p">
+          <div class="foto"><img src="./img/clinica-detalhe.webp" srcset="img/clinica-detalhe-520.webp 520w, img/clinica-detalhe.webp 900w" sizes="(max-width: 899px) 78vw, 360px" alt="Imagen ilustrativa: bandeja con el lápiz Dermapen, agujas, frasco y algodones" width="900" height="1125" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="./img/clinica-detalhe-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Dermapen</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--p">
+          <div class="foto"><img src="./img/clinica-espera.webp" srcset="img/clinica-espera-520.webp 520w, img/clinica-espera.webp 900w" sizes="(max-width: 899px) 78vw, 360px" alt="Imagen ilustrativa: piedras calientes sobre una toalla rosada" width="900" height="1125" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="./img/clinica-espera-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Piedras calientes</figcaption>
+        </figure>
+    </div>
+  </div>
+</section>
+
+
+    <section class="secao trabalhos" id="trabajos">
+  <div class="miolo">
+    <header class="cab">
+      <h2 class="titulo" data-palavras>Sus <span class="marca-letra">trabajos.</span></h2>
+      <p class="corpo" data-entra>Fotos publicadas por Life Fit en su Instagram. Cada piel responde distinto.</p>
+    </header>
+    <div class="trabalhos__grade">
+      <figure class="trabalho" data-entra>
+        <img src="./img/real-rostro.webp" alt="Antes y después de un tratamiento de rostro, foto publicada por Life Fit" width="640" height="640" loading="lazy" decoding="async">
+        <figcaption>Antes y después · rostro</figcaption>
+      </figure>
+      <figure class="trabalho" data-entra>
+        <img src="./img/real-menton.webp" alt="Antes y después de un tratamiento de mentón, foto publicada por Life Fit" width="640" height="640" loading="lazy" decoding="async">
+        <figcaption>Antes y después · mentón</figcaption>
+      </figure>
+      <figure class="trabalho trabalho--v" data-entra>
+        <img src="./img/real-masaje.webp" alt="Manos de la terapeuta durante un masaje descontracturante en la espalda" width="361" height="640" loading="lazy" decoding="async">
+        <figcaption>Masaje descontracturante</figcaption>
+      </figure>
+    </div>
+    <p class="trabalhos__mais" data-entra><a class="fio-link" href="https://www.instagram.com/lifefitcoronel/" target="_blank" rel="noopener">Ver más en @lifefitcoronel</a></p>
+  </div>
+</section>
+
+
+    <section class="secao duvidas" id="duvidas">
+  <div class="miolo duvidas__miolo">
+    <header class="duvidas__cab">
+      <h2 class="titulo" data-palavras>Antes de su <span class="marca-letra">hora.</span></h2>
+      <p class="corpo" data-entra>Las preguntas más comunes antes de reservar. Si la suya no está aquí, escríbanos por WhatsApp.</p>
+      <a class="fio-link duvidas__link" href="#agendar" data-zap="Hola, tengo una duda." data-entra>Preguntar por WhatsApp</a>
+    </header>
+    <div class="duvidas__lista">
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-0" id="perg-0"><span>¿Cómo reservo?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-0" role="region" aria-labelledby="perg-0"><div><p>Toque “Reservar hora”, elija tratamiento, día y hora, y deje el abono. La confirmación le llega por WhatsApp.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-1" id="perg-1"><span>¿Para qué es el abono?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-1" role="region" aria-labelledby="perg-1"><div><p>Deja su hora reservada. El monto y cómo se descuenta del tratamiento: [completar].</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-2" id="perg-2"><span>¿Dónde están?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-2" role="region" aria-labelledby="perg-2"><div><p>En Sotomayor 505, Coronel.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-3" id="perg-3"><span>¿Puedo regalar un tratamiento?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-3" role="region" aria-labelledby="perg-3"><div><p>Sí. Hay gift cards desde $20.000, para limpiezas faciales, masajes y presoterapia.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-4" id="perg-4"><span>¿Qué incluye el pack rejuvenecedor?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-4" role="region" aria-labelledby="perg-4"><div><p>Ocho sesiones que combinan IPL (luz pulsada) y Dermapen (microagujas). Valor publicado: $129.000; confirme vigencia al reservar.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-5" id="perg-5"><span>¿Puedo preguntar antes de reservar?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-5" role="region" aria-labelledby="perg-5"><div><p>Claro. Escriba al WhatsApp +56 9 9901 1514.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="agendar" id="agendar" data-fecho data-cena>
+  <!-- la mujer no vive en ninguna de las dos partes: queda encima de la división, la cabeza entre las mitades del
+       nombre y el cuerpo en el bloque de color -->
+  <div class="agendar__alto" aria-hidden="true">
+    <div class="agendar__nome marca-letra">
+      <span class="agendar__metade agendar__metade--a" data-desliza="1" data-modo="chega"><span>Life</span></span>
+      <span class="agendar__metade agendar__metade--b" data-desliza="-1" data-modo="chega"><span>Fit</span></span>
+    </div>
+  </div>
+  <div class="agendar__bloco">
+    <img class="agendar__mulher" src="./img/entre.webp" alt="Imagen ilustrativa: mujer de cabello oscuro y camiseta de tirantes rosada, riendo con los ojos cerrados" width="919" height="1433" loading="lazy" decoding="async">
+    <div class="agendar__cartao">
+      <div class="agendar__chamada">
+        <h2 class="agendar__titulo" data-palavras>Su hora, <span class="marca-letra">reservada.</span></h2>
+        <p class="corpo" data-entra>Elija tratamiento, día y hora. Deja un abono y su cita queda lista.</p>
+        <div class="agendar__acoes" data-entra>
+          <a class="botao" href="#agendar" data-agendar><span>Reservar hora</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+          <a class="fio-link" href="https://wa.me/56999011514" data-zap="Hola, quiero reservar una hora en Life Fit.">Escribir por WhatsApp</a>
+        </div>
+      </div>
+      <dl class="agendar__dados">
+        <div data-entra><dt>Dirección</dt><dd>Sotomayor 505, Coronel</dd></div>
+        <div data-entra><dt>Horarios</dt><dd>[completar]</dd></div>
+        <div data-entra><dt>Contacto</dt><dd><a class="fio-link" href="https://wa.me/56999011514" data-zap="Hola, quiero consultar por un tratamiento.">+56 9 9901 1514</a><br><a class="fio-link" href="https://www.instagram.com/lifefitcoronel/" target="_blank" rel="noopener">@lifefitcoronel</a></dd></div>
+      </dl>
+    </div>
+
+    <footer class="rodape">
+      <a class="rodape__marca" href="#inicio" aria-label="Life Fit, volver al inicio"><span class="rodape__linha"><span class="marca-letra">Life Fit</span><svg class="marca-rosa" viewBox="0 0 40 56" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 15c-2.4-1.6-2.2-4.6.4-5.2 2.6-.6 4.4 1.8 3.2 4.2-1.4 2.8-6 3-7.8.2-2-3 .4-7.4 4.6-7.8 4.6-.4 8 3.2 7.2 7.6-.8 4.8-6.2 7.4-10.6 5.6-4.6-1.8-6-7.4-3-11.4"/><path d="M11.6 9.6C9.4 13 9.6 18 12.6 21c3.2 3.2 9 3.6 13 .8 3.4-2.4 4.8-7 3.4-10.8"/><path d="M19.6 24.6c-.6 8-1.8 16-5 25.4"/><path d="M17.8 36c-4.4-3.6-9.6-3.8-12.4-1 3.8 2.6 8.4 3 12.4 1Z"/><path d="M18.6 31.6c3.6-3.4 8.4-4 11.6-1.8-3.2 2.8-7.8 3.4-11.6 1.8Z"/></g></svg></span><span class="rodape__sub">Salud y Belleza</span></a>
+      <nav class="rodape__menu" aria-label="Pie de página">
+        <a class="fio-link" href="#tratamentos">Tratamientos</a>
+        <a class="fio-link" href="#sala">La sala</a>
+        <a class="fio-link" href="#trabajos">Sus trabajos</a>
+        <a class="fio-link" href="#duvidas">Dudas</a>
+        <a class="fio-link" href="https://www.instagram.com/lifefitcoronel/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <p class="rodape__legal pequeno">© 2026 Life Fit · Salud y Belleza, Coronel. Imágenes ilustrativas, salvo las de “Sus trabajos”.</p>
+    </footer>
+  </div>
+</section>
+
+  </main>
+
+  <div class="agenda" id="agenda" role="dialog" aria-modal="true" aria-labelledby="agenda-titulo" hidden>
+  <div class="agenda__veu" data-fechar></div>
+  <div class="agenda__gaveta">
+    <header class="agenda__topo">
+      <p class="agenda__passo pequeno" data-passo-rotulo>Paso 1 de 4</p>
+      <h2 class="agenda__titulo" id="agenda-titulo" data-passo-titulo>Elija el tratamiento</h2>
+      <span class="agenda__barra" aria-hidden="true"><i></i></span>
+      <button class="agenda__fechar" type="button" data-fechar aria-label="Cerrar la agenda"><svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.5 2.5l9 9M11.5 2.5l-9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+    </header>
+    <div class="agenda__corpo" data-corpo></div>
+    <footer class="agenda__rodape">
+      <button class="agenda__voltar" type="button" data-voltar hidden>Volver</button>
+      <p class="agenda__resumo pequeno" data-resumo>Nada elegido todavía</p>
+      <button class="botao agenda__seguir" type="button" data-seguir disabled><span class="agenda__seguir-txt">Continuar</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    </footer>
+  </div>
+</div>
+
+
+</body>
+</html>
